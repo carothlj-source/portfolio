@@ -7,4 +7,4 @@ I’m Lindsey Carothers, a Senior currently pursuing a BS in Business Analytics 
 
 ## Projects
 
-  - Oxford Rental Market Analysis (ISA 401): compared 70 Oxford, Ohio student rental listings to HUD Fair Market Rent using R (web scraping, APIs, LLM extraction) and Tableau. [Tableau Story](https://public.tableau.com/app/profile/camryn.yoder/viz/OxfordRentalMarketAnalysis/OxfordRentalStory) · [GitHub Repo](https://github.com/camrynyoder/ISA401-Oxford-Rental-Market) · [Siny App](https://lindseycarothers.shinyapps.io/oxford-rent-check/)
+  - Oxford Rental Market Analysis (ISA 401): compared 70 Oxford, Ohio student rental listings to HUD Fair Market Rent using R (web scraping, APIs, LLM extraction) and Tableau. [Tableau Story](https://public.tableau.com/app/profile/camryn.yoder/viz/OxfordRentalMarketAnalysis/OxfordRentalStory) · [GitHub Repo](https://github.com/camrynyoder/ISA401-Oxford-Rental-Market) · [Shiny App](https://lindseycarothers.shinyapps.io/oxford-rent-check/)
